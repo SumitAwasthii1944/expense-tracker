@@ -1,0 +1,122 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f9fc;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+main {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.balance-card h2 {
+  margin-bottom: 0.5rem;
+}
+
+#balance {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #4caf50;
+}
+
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.input-group input,
+.input-group select,
+.input-group button {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.input-group button {
+  background: #2575fc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.5rem 0;
+  padding: 0.7rem 1rem;
+  border-left: 6px solid;
+  border-radius: 8px;
+  background: #f0f4ff;
+}
+
+li.income {
+  border-color: #4caf50;
+}
+
+li.expense {
+  border-color: #f44336;
+}
+
+li button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+.dark-mode .card {
+  background: #1e1e1e;
+  box-shadow: none;
+}
+
+.dark-mode #balance {
+  color: #81c784;
+}
+
+.dark-mode li {
+  background: #2c2c2c;
+}
+
+.dark-mode li.income {
+  border-color: #81c784;
+}
+
+.dark-mode li.expense {
+  border-color: #e57373;
+}
