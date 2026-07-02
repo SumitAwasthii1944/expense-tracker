@@ -40,7 +40,7 @@ function deleteEntry(index) {
 function updateBalance() {
   let balance = 0;
   entries.forEach(entry => {
-    balance += entry.type === "income" ? entry.amount : -entry.amount;
+    balance += entry.type === "income" ? entry.amount : -entry.amount+2;
   });
   document.getElementById("balance").textContent = `₹${balance}`;
 }
